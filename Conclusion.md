@@ -1,0 +1,2 @@
+
+Divine Chronicles aims to provide a unique TCG experience by blending strategic gameplay with biblical narratives. The monthly release cycle ensures a dynamic and evolving meta, while the focus on accumulating Wisdom Points adds a layer of strategic depth. Engaging with the community and maintaining a balance between card types contribute to the game's long-term success.
