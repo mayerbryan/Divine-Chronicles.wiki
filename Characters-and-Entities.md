@@ -1,10 +1,7 @@
 Player Characters
-
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+Character| Unique Effect
+--- | --- 
 Abigail | Wise Counsel: Gain 1 Wisdom Point. Opponent discards one random card.
--- | --
 Abner | Military Commander: Opponent discards one random card. Gain 1 Faith Point.
 Abraham | Father of Nations: Draw a card from the deck. Opponent loses 1 Wisdom Point.
 Adam | First Man's Legacy: Gain 2 Faith Points. Opponent loses 1 Wisdom Point.
@@ -75,6 +72,3 @@ Zadok | Loyal Priest: Peek at the top three cards of your deck. Gain 1 Faith Poi
 Zechariah | Prophet of Restoration: Heal 1 Faith Point. Draw a card from the deck.
 Zipporah | Nomadic Defender: Peek at the top two cards of your deck. Opponent loses 1 Wisdom Point.
 
-<!--EndFragment-->
-</body>
-</html>
